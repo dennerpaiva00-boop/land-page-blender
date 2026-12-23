@@ -1,0 +1,8 @@
+{
+  "name": "Material Flask",
+  "description": "Single-product storefront for the Pulse Portable Blender with diagonal split showcase, colorway switching, before-and-after blend slider, favorites, and cart drawer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
